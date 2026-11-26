@@ -2,7 +2,7 @@
 <manifest>
 
   <remote  name="evo"
-           fetch="https://github.com/Evolution-X"
+           fetch="https://github.com/Aurora-AOSP"
            sync-c="true"
            sync-j="4"
            revision="refs/heads/cnb" />
